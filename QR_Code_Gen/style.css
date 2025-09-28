@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+
+:root {
+    --primary-color: #47185c;
+   --primary-dark: #14001d;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+html {
+    font-family: "poppins", sans-serif;
+}
+
+body{
+    background-color: var(--primary);
+}
+
+
+.container {
+    display: grid;
+    place-items: center;
+    /* justify-content: center; */
+    /* align-items: center; */
+    height: 100vh;
+    background-color: #47185c;
+}
+
+.box {
+    width: 400px;
+    /* height: 200px;    */
+    background-color: white;
+    padding: 20px;
+    /* border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease; */
+}
+
+.upper h1{
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 32px;
+}
+
+
+.upper {
+   display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;   
+}
+
+form {
+    margin-top: 10px;
+    gap: 20px;
+}
+
+form input {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form input  :focus-visible {
+    /* outline: none; */
+    border: 1px solid var(--primary-color);
+    outline: 1px solid var(--primary-color);
+}
+
+
+
+form button {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    /* border-radius: 5px; */
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    /* opacity: 0.9; */
+}   
+
+   
+form button:hover {
+    background-color: var(--primary-dark);
+    opacity: 1;
+}
+
+form button :active {
+    background-color: var(--primary-dark);
+    opacity: 1;
+}
+
+.qr_container{
+    border: 1px solid var(--primary-color);
+    display: none;
+    justify-content: center;
+}
+
+.qr_container.show{
+    border: 1px solid var(--primary-color);
+    display: flex;
+    justify-content: center;
+    
+}
+
+.qr_container img{
+   height: 150px;
+}
